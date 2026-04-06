@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 20px;
+}
+
+.container, .perfil {
+  max-width: 800px;
+  margin: auto;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  flex: 1;
+}
+
+.noticia {
+  margin-bottom: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  .grid {
+    flex-direction: column;
+  }
+}
